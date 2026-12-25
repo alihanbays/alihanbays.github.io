@@ -56,16 +56,28 @@ const TAGS = {
     name: "REST API",
     class: "bg-emerald-600 text-white",
   },
+  LLM: {
+    name: "LLM",
+    class: "bg-teal-600 text-white",
+  },
 }
 const PROJECTS = [
   {
     title: "Social Media Platform",
     description:
-      "Full-stack social media platform. OAuth authentication, many-to-many relationship modeling for follow system, RESTful API architecture. Complex database queries for dynamic timeline rendering.",
-    link: "https://github.com/alihanbays/twitter-clone",
-    github: "https://github.com/alihanbays/twitter-clone",
-    image: "/projects/twitter-clone.webp",
+      "Backend-heavy social platform in .NET 8. JWT auth with rotating refresh tokens, cursor-paginated feeds, and a fanout-on-write home timeline.",
+    link: "https://github.com/alihanbays/phoenix",
+    github: "https://github.com/alihanbays/phoenix",
+    image: "/projects/phoenix.webp",
     tags: [TAGS.CSHARP, TAGS.DOTNET, TAGS.ASPNET, TAGS.REST],
+  },
+  {
+    title: "LLM Order Extractor",
+    description:
+      "Public, sanitized ingestion pipeline that reads order emails, uses LLM-assisted parsing to extract structured line items, validates them against a product catalog, and exports ERP-ready batch files. The default demo runs on mock fixtures, not a real mailbox.",
+    github: "https://github.com/alihanbays/llm-order-parser",
+    image: "/projects/llm-order-parser.svg",
+    tags: [TAGS.PYTHON, TAGS.LLM],
   },
   {
     title: "YouTube Clone",
@@ -84,9 +96,9 @@ const PROJECTS = [
     tags: [TAGS.CPP, TAGS.RAYLIB],
   },
   {
-    title: "Game Engine",
+    title: "SDL3 Pong",
     description:
-      "Game engine implementation from scratch. Real-time game loop architecture, collision detection algorithms, and low-level 2D rendering. Systems programming and graphics fundamentals.",
+      "Two-player Pong clone built from scratch in C++ and SDL3, with a real-time game loop, collision detection, and 2D rendering.",
     github: "https://github.com/alihanbays/SDL3-Pong",
     image: "/projects/pong.gif",
     tags: [TAGS.CPP, TAGS.SDL],

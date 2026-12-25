@@ -7,13 +7,13 @@ import MoonIcon from "./icons/Moon.astro"
   <button
     transition:persist
     id="theme-toggle-btn"
-    class="relative w-14 h-7 bg-gray-300 dark:bg-gray-600 rounded-full transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
+    class="relative w-10 h-6 [--slider-shift:1rem] sm:w-14 sm:h-7 sm:[--slider-shift:1.75rem] bg-gray-300 dark:bg-gray-600 rounded-full transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
     aria-label="Toggle theme"
   >
     <span class="sr-only">Toggle theme</span>
     <div
       id="theme-toggle-slider"
-      class="absolute top-0.5 left-0.5 w-6 h-6 bg-white rounded-full shadow-md transition-transform duration-300 flex items-center justify-center"
+      class="absolute top-0.5 left-0.5 w-5 h-5 sm:w-6 sm:h-6 bg-white rounded-full shadow-md transition-transform duration-300 flex items-center justify-center"
     >
       <SunIcon id="light-icon" class="size-4 text-yellow-500 absolute" />
       <MoonIcon id="dark-icon" class="size-4 text-blue-400 absolute opacity-0" />
@@ -43,7 +43,7 @@ import MoonIcon from "./icons/Moon.astro"
 
     if (slider && lightIcon && darkIcon) {
       if (isDark) {
-        slider.style.transform = "translateX(1.75rem)"
+        slider.style.transform = "translateX(var(--slider-shift))"
         lightIcon.style.opacity = "0"
         darkIcon.style.opacity = "1"
       } else {

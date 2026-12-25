@@ -2,25 +2,50 @@
 import ExperienceItem from "./ExperienceItem.astro"
 const EXPERIENCE = [
   {
-    date: "Nov 2024 - Present",
+    date: "June 2026 - Present",
+    title: "Software Engineer (Data Integration)",
+    company: "Torrance Memorial Medical Center",
+    location: "Los Angeles, CA",
+    description:
+      "Build and own LLM-powered data pipelines that bring HL7 and claims data into hospital systems.",
+    highlights: [
+      "Own claims and eligibility ETL loads end to end, with data quality checks on every upload.",
+      "Built a Python patient-matching tool for population health that replaced matching by hand.",
+      "Own HL7 vendor feeds on Oracle Health (Cerner) from file spec through go-live and support.",
+      "Rewrote pipeline-health rules that tracked the wrong metrics and built monitoring dashboards.",
+      "Built LLM evals and test sets that check pipeline output before it reaches production.",
+    ],
+    tech: "Python, SQL, Oracle Health (Cerner), CCL, HL7, SSIS, pytest, LLMs",
+  },
+  {
+    date: "August 2024 - June 2026",
     title: "Software Engineer",
-    company: "Blue Cross of Idaho",
+    company: "In Time Tec (contract at Blue Cross of Idaho)",
+    location: "Boise, ID",
     description:
-      "Engineered data transformation services for healthcare interoperability. Architected end-to-end pipeline migrating 10M+ patient records. Built production RESTful APIs for enterprise systems.",
+      "Owned Python services and data pipelines moving 10M+ records a day with zero downtime.",
+    highlights: [
+      "Built versioned REST and gRPC APIs that other teams used for member data.",
+      "Ran AWS services at 99.9% uptime with Terraform, CI/CD and an on-call rotation.",
+      "Added logging, monitoring and dashboards that cut incident fix time by 40%.",
+      "Handled parts of our CI/CD move from Jenkins to GitLab and did code reviews.",
+      "Shipped canary rollouts, health checks and rollbacks on Kubernetes.",
+    ],
+    tech: "Python, SQL, PostgreSQL, DynamoDB, AWS, Terraform, Docker, Kubernetes, GitLab",
   },
   {
-    date: "Oct 2024 - Present",
-    title: "Software Development Engineer",
-    company: "In Time Tec",
-    description:
-      "Contracted to Blue Cross of Idaho for full-stack development on backend systems and cloud infrastructure.",
-  },
-  {
-    date: "Feb 2022 - July 2024",
+    date: "February 2022 - July 2024",
     title: "Software Developer",
     company: "OSU Center for Applied Systems and Software",
+    location: "Corvallis, OR",
     description:
-      "Led enterprise-scale migration from monolithic architecture to microservices. Designed event-driven communication patterns with message brokers. Built single-page applications with modern frameworks.",
+      "Built features for ODOT's traffic incident system and helped break up its monolith.",
+    highlights: [
+      "Built C# and TypeScript features staff use to report, assign and track traffic incidents.",
+      "Helped split the monolith into 8+ services, which cut deploy time by 60%.",
+      "Wrote xUnit/NUnit and Jest tests and shipped changes through CI/CD.",
+    ],
+    tech: "C#/.NET, TypeScript, xUnit/NUnit, Jest, Docker, ActiveMQ, CI/CD, REST, SQL",
   },
 ]
 ---
